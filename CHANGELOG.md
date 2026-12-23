@@ -1,3 +1,9 @@
+## [1.24.0](https://github.com/Pruuingoo/browzomje-patches/compare/v1.23.0...v1.24.0) (2026-12-23)
+
+### ✨ New Features
+
+* PIN account lock, liquid glass navigation and bar inspector ([6e63267](https://github.com/Pruuingoo/browzomje-patches/commit/6e63267be109b25e04020b383f8227968cc184ed))
+
 ## [1.23.0](https://github.com/browzomje/browzomje-patches/compare/v1.22.1...v1.23.0) (2026-12-09)
 
 ### ✨ New Features
